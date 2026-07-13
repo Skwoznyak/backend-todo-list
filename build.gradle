@@ -14,7 +14,7 @@ plugins {
 }
 
 ext {
-    jwtVersion = "4.5.0"
+    jwtVersion = "4.6.0"
     openApiVersion = "2.8.5"
     selenideVersion = "7.7.2"
     allureSelenideVersion = "2.29.1"
